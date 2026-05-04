@@ -66,8 +66,22 @@
             <!-- Boas Vindas -->
             <article class="hero-content">
                 <span> 👋 Olá, eu sou José Obregón</span>
-                <h1>Desenvolvedor <h1 class="green-h1">Full-Stack</h1></h1>
+                <h1>Desenvolvedor <span class="green-h1">Full-Stack</span></h1>
                 <p>Transformo ideias em código e crio experiências digitais incríveis.</p>
+
+                <div class="tech-container">
+                    <span class="tech-label">Tecnologias</span>
+                    <div class="tech-icons">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" title="React">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" alt="NestJS" title="NestJS">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" title="HTML5">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" title="CSS3">
+                    </div>
+                </div>
             
                 <div class="buttons-container">
                     <a href="#contact" class="botao">Entre em Contato</a>
@@ -78,7 +92,7 @@
 
             <!-- IMAGEM -->
             <figure class="hero-image">
-                <img src="./assets/img/foto_dev_jose.png" 
+                <img src="./assets/img/ChatGPT Image 3 de mai. de 2026, 22_45_34.png" 
                 alt="Foto do autor."
                 class="float-animation">
             </figure>
@@ -88,37 +102,7 @@
         <!-- Seção sobre o autor -->
         <section id="about" class="section-container about-container">
             
-            <figure class="about-image">
-                <img src="./assets/img/avatar_dev_jose.png" alt="Foto do perfil">
-            </figure>
-
-            <article class="about-content">
-                <h2>Sobre mim</h2>
-                <p>
-                    Desenvolvedor Full Stack com conhecimento em JavaScript, NestJS, React e TypeScript, unindo o rigor lógico da Engenharia à agilidade do desenvolvimento de software moderno. Especialista na construção de APIs escaláveis e sistemas robustos, utilizo metodologías ágeis para garantir entregas de alto valor técnico e alinhamento total aos objetivos de negócio.
-                </p>
-                <p>
-                    Experto em Qualidade de Sistemas e comunicação trilíngue, resolvo problemas em times diversos. Sou resiliente e foco em código limpo para gerar eficiência e inovação.
-                </p>
-
-                <div class="about-buttons-data">
-                    <div class="buttons-container">
-                        <a href="#" target="_blank" class="botao">GitHub</a>
-                        <a href="#" target="_blank" class="botao-outline">Currículo</a>
-                    </div>
-
-                    <div class="data-container">
-                        <div class="data-item">
-                            <span class="data-number">+700</span>
-                            <span class="data-label">Contatos</span>
-                        </div>
-                        <div class="data-item">
-                            <span class="data-number">13</span>
-                            <span class="data-label">Repositórios</span>
-                        </div>
-                    </div>
-                </div>
-            </article>
+            
         </section>
 
         <!-- Projetos do autor  -->
@@ -128,37 +112,8 @@
             <!-- Swiper Container -->
             <div class="swiper projects-swiper">
                 <div class="swiper-wrapper">
-                    <div class="swiper-slide">
-
-                        <article class="project-card">
-                            <figure class="project-image">
-                                <img src="./assets/icons/languages/github.svg" 
-                                alt="Ícone GitHub">
-                            </figure>
-
-                            <div class="project-content">
-                                <h3>Master CRM</h3>
-                                <p>Master CRM es un ecosistema desarrollado con Nest.js, Node.js y MySQL para optimizar la gestión de clientes, automatizando flujos de trabajo y centralizando datos estratégicos para mejorar la eficiencia operativa.</p>
-
-                                <div class="project-tag">
-                                    <span class="tag">GitHub</span>
-                                </div>
-                                <!-- <div class="project-img">
-                                    <img src="./assets/img/Captura de Tela 2026-04-29 às 22.47.42.png" alt="Imagem do projeto Master CRM">
-                                </div> -->
-
-                                <!-- PARA FUTURA IMPLEMENTAÇÃO - IMAGENS DOS PROJETOS -->
-
-                                <div class="project-buttons">
-                                    <a href="#" target="_blank" class="botao botao-sm">GitHub</a>
-                                    <a href="#" target="_blank" class="botao-outline botao-sm">Deploy</a>
-                                </div>
-                            </div>
-
-                        </article>
-                    </div>
+    
                 </div>
-
                 <!-- Botões de navegação -->
                 <div class="swiper-button-next"></div>
                 <div class="swiper-button-prev"></div>
@@ -190,7 +145,9 @@
             </article>
 
             <!-- FORMULÁRIO -->
-            <form id="formulario">
+            <form id="formulario" action="https://formsubmit.co/1a78fcff9c70f48d06fa1430871e91f7" method="POST">
+                <input type="hidden" name="_next" value="http://localhost:5500/success.html">
+                <input type="hidden" name="_captcha" value="false">
 
                 <label for="nome">Nome</label>
                 <input id="nome" name="nome" type="text" placeholder="Digite o seu nome completo">
@@ -219,6 +176,12 @@
     <footer>
         Desenvolvido por José Javier Torrealba Obregón - 2026
     </footer>
+
+    <!-- SWIPER JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Script JavaScript-->
+    <script src="assets/js/scripts.js"></script>
 
 </body>
 </html>
